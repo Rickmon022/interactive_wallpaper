@@ -2,7 +2,7 @@
 
 A desktop wallpaper that reacts to where you are. Move your head left or right in front of the webcam and the wallpaper shifts perspective in real time, creating a 3D parallax effect.
 
-![Preview](assets/preview.gif)
+https://github.com/user-attachments/demo.mp4
 
 ## How It Works
 
